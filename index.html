@@ -1,122 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Doe - Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>Portfolio Website</title>
 </head>
 <body>
-
     <header>
+        <a href="#" class="logo">* N.G</a>
+
         <nav>
-            <a href="#hero" class="logo">JD</a>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <a href="#" class="active"> Home</a>
+            <a href="#" >Services</a>
+            <a href="#" >Skills</a>
+            <a href="#" >Education</a>
+            <a href="#" >Experience</a>
+            <a href="#" >Contact</a>
         </nav>
     </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="hero">
-            <div class="hero-content">
-                <img src="https://i.pravatar.cc/150?img=32" alt="Profile Picture" class="profile-pic">
-                <h1 class="name">John Doe</h1>
-                <p class="tagline">Creative Web Developer & UI/UX Enthusiast</p>
-                <a href="#projects" class="cta-button">View My Work</a>
+    <section class="home">
+        <div class="home-img">
+            <img src="main.jpg" alt="">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>Nkihil </span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus labore dolores esse. Odit similique doloribus tenetur doloremque, sunt commodi in ipsa repudiandae debitis deleniti blanditiis quibusdam quaerat neque asperiores ea.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>  
             </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="container">
-            <h2>About Me</h2>
-            <p>
-                Hello! I'm John, a passionate developer with a love for creating beautiful, intuitive, and high-performance web applications. With a background in both design and development, I bridge the gap between aesthetics and functionality. I'm always eager to learn new technologies and take on challenging projects.
-            </p>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="container">
-            <h2>My Projects</h2>
-            <div class="project-grid">
-                <div class="card">
-                    <img src="https://picsum.photos/seed/project1/400/250" alt="Project 1">
-                    <div class="card-content">
-                        <h3>Project One</h3>
-                        <p>A sleek and modern e-commerce platform built with React and Node.js, featuring a seamless user experience.</p>
-                        <div class="card-footer">
-                            <a href="#" class="project-link">View Live</a>
-                            <a href="#" class="project-link">Source Code</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="https://picsum.photos/seed/project2/400/250" alt="Project 2">
-                    <div class="card-content">
-                        <h3>Project Two</h3>
-                        <p>A data visualization dashboard for tracking real-time analytics, created using D3.js and a Python backend.</p>
-                         <div class="card-footer">
-                            <a href="#" class="project-link">View Live</a>
-                            <a href="#" class="project-link">Source Code</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="https://picsum.photos/seed/project3/400/250" alt="Project 3">
-                    <div class="card-content">
-                        <h3>Project Three</h3>
-                        <p>A mobile-first social media application focused on photo sharing, developed with Flutter and Firebase.</p>
-                         <div class="card-footer">
-                            <a href="#" class="project-link">View Live</a>
-                            <a href="#" class="project-link">Source Code</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="container">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item">HTML5</div>
-                <div class="skill-item">CSS3 & Sass</div>
-                <div class="skill-item">JavaScript (ES6+)</div>
-                <div class="skill-item">React</div>
-                <div class="skill-item">Node.js</div>
-                <div class="skill-item">Python</div>
-                <div class="skill-item">SQL & NoSQL</div>
-                <div class="skill-item">Figma</div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="container">
-            <h2>Get In Touch</h2>
-            <p>I'm currently open to new opportunities. Feel free to reach out!</p>
-            <a href="mailto:email@example.com" class="cta-button">Say Hello</a>
-            <div class="social-links">
-                <a href="#"><i class="material-icons">public</i></a> <!-- Placeholder for a real icon like GitHub/LinkedIn -->
-                <a href="#"><i class="material-icons">code</i></a>
-                <a href="#"><i class="material-icons">email</i></a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2024 John Doe. All rights reserved.</p>
-    </footer>
-
-    <a href="#hero" class="scroll-to-top">
-        <i class="material-icons">arrow_upward</i>
-    </a>
-
-    <script src="script.js"></script>
+            <a href="#" class="btn">Hire me</a>
+        </div>
+    </section>
 </body>
 </html>
